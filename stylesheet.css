@@ -1,0 +1,102 @@
+body {
+	background-color: rgba(14, 15, 20, 1.0);
+	margin: 0;
+	user-select: none;
+}
+header {
+	display: flex;
+	height: 100px;
+	align-items: center;
+	justify-content: center;
+}
+#loading {
+	position: absolute;
+	z-index: 3;
+	width: 100vw;
+	height: 100vh;
+	background-color: rgba(14, 15, 20, 1.0);
+	opacity: 1;
+	transition: opacity 1s; 
+}
+#loading.fade {
+  opacity: 0;
+}
+#searchbar {
+	background-color: rgba(14, 15, 20, 1.0);
+	border: 1px solid rgba(42, 45, 57, 1.0);
+	color: rgba(255, 255, 255, 1.0);
+	width: 75vw;
+	height: 50px;
+	border-radius: 75vw 0 0 75vw;
+	padding-left: 25px;
+	font-size: 16px;
+	box-sizing: border-box;
+	font-family: Figtree;
+	outline: none;
+	box-shadow: 0 0 0px rgba(141, 130, 255, 0);
+	transition: box-shadow 0.2s;
+}
+#searchbutton {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: rgba(28, 30, 39, 1.0);
+	border: 1px solid rgba(42, 45, 57, 1.0);
+	border-left: 0;
+	width: 50px;
+	height: 50px;
+	border-radius: 0 75vw 75vw 0;
+	box-shadow: 0 0 0px rgba(141, 130, 255, 0);
+	transition: box-shadow 0.4s;
+}
+#searchbar:focus {
+	box-shadow: 0 0 12px rgba(141, 130, 255, 1.0);
+}
+#searchbutton img {
+	height: 1.25rem;
+	width: 1.25rem;
+}
+#list {
+	display: flex;
+	flex-flow: wrap;
+	list-style-type: none;
+	padding: 25px;
+	margin: 0;
+	gap: 0.8rem;
+	justify-content: center;
+}
+.listitem {
+	display: flex;
+	flex-direction: column;
+	height: 10rem;
+	aspect-ratio: 16/9;
+	align-items: center;
+	transition: 0.4s;
+}
+.listitem:hover {
+	transform: scale(1.1);
+}
+.listitem:active {
+	transform: scale(0.95);
+}
+.listitem img {
+	width: 85%;
+	aspect-ratio: 16/9;
+	border-radius: 1rem;
+	cursor: pointer;
+	background: linear-gradient(225deg, #8D82FF, #FF82FF, #8D82FF);
+	transition: padding 0.2s, box-shadow 0.2s;
+}
+.listitem:hover img {
+	padding: 5px;
+	box-shadow: 0 0 25px #8D82FF;
+}
+.listitem:active img {
+	padding: 0;
+	box-shadow: 0 0 0 #8D82FF;
+}
+.listitem span {
+	font-family: Figtree;
+	color: white;
+	font-size: 18px;
+}
